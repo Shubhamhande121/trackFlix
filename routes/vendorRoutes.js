@@ -1,7 +1,7 @@
 const express = require('express');
 const router = express.Router();
 const vendorController = require('../controllers/vendorController');
-const authMiddleware = require('../middleware/authmiddleware');
+const authMiddleware = require('../middleware/authMiddleware'); // ✅ Fixed
 
 // ============================================
 // Public Routes (No authentication required)
